@@ -1,0 +1,97 @@
+* {
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f7c6d0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  width: 400px;
+  position: relative;
+}
+
+.icon {
+  width: 80px;
+}
+
+.buttons {
+  margin-top: 30px;
+  position: relative;
+  height: 80px;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+#yesBtn {
+  background: #ff4d6d;
+  color: white;
+}
+
+#noBtn {
+  background: #ddd;
+  position: absolute;
+  left: 120px;
+  padding: 8px 20px;
+  font-size: 14px;
+  transition: left 0.1s, top 0.1s;
+}
+
+.hidden {
+  display: none;
+}
+
+.yay-img {
+  width: 250px;
+  margin-top: 20px;
+}
+
+/* Confetti */
+.confetti {
+  position: fixed;
+  top: -10px;
+  z-index: 1000;
+  opacity: 1;
+  animation: confettiFall linear forwards;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes confettiFall {
+  0% {
+    top: -10px;
+    opacity: 1;
+    transform: translateX(0) rotateZ(0deg);
+  }
+  25% {
+    transform: translateX(-30px) rotateZ(90deg);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(20px) rotateZ(180deg);
+    opacity: 0.9;
+  }
+  75% {
+    transform: translateX(-15px) rotateZ(270deg);
+    opacity: 0.7;
+  }
+  100% {
+    top: 105vh;
+    transform: translateX(10px) rotateZ(360deg);
+    opacity: 0;
+  }
+}
